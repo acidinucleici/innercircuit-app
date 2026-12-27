@@ -1,0 +1,133 @@
+{
+  "format": "innercircuit",
+  "version": 1,
+  "projects": [
+    {
+      "id": "4b802e12aea6be11",
+      "name": "Demo · Edificio uffici",
+      "unit": "m",
+      "nodes": [
+        {
+          "id": "f400939e6cfae335",
+          "name": "Ingresso Principale",
+          "hint": "Accanto alle porte scorrevoli, a destra",
+          "zone": "Piano terra",
+          "x": 0,
+          "y": 160
+        },
+        {
+          "id": "04d401f4f90e181b",
+          "name": "Atrio",
+          "hint": "Sul totem informativo al centro",
+          "zone": "Piano terra",
+          "x": 260,
+          "y": 160
+        },
+        {
+          "id": "06fabf00cceec753",
+          "name": "Corridoio Nord",
+          "hint": "Vicino all’estintore",
+          "zone": "Piano terra",
+          "x": 520,
+          "y": 0
+        },
+        {
+          "id": "6da3356d303485e9",
+          "name": "Ascensore B",
+          "hint": "Parete sinistra dell’ascensore",
+          "zone": "Piano terra",
+          "x": 520,
+          "y": 320
+        },
+        {
+          "id": "f6510bf41de48fc9",
+          "name": "Sala Server",
+          "hint": "Sulla porta con il badge reader",
+          "zone": "Piano 1",
+          "x": 780,
+          "y": 160
+        },
+        {
+          "id": "8f2927baa31a1622",
+          "name": "Area Ristoro",
+          "hint": "Di fianco al distributore automatico",
+          "zone": "Piano terra",
+          "x": 260,
+          "y": 420
+        }
+      ],
+      "cables": [
+        {
+          "id": "fcaa86114199adab",
+          "a": "f400939e6cfae335",
+          "b": "04d401f4f90e181b",
+          "distance": 12,
+          "oneWay": false,
+          "blocked": false,
+          "instructionsAB": "Entra e prosegui dritto fino al totem.",
+          "instructionsBA": "Vai verso le porte scorrevoli."
+        },
+        {
+          "id": "f8a56732554061bd",
+          "a": "04d401f4f90e181b",
+          "b": "06fabf00cceec753",
+          "distance": 18,
+          "oneWay": false,
+          "blocked": false,
+          "instructionsAB": "Prendi il corridoio a sinistra del totem.",
+          "instructionsBA": "Torna in fondo al corridoio fino all’atrio."
+        },
+        {
+          "id": "c05253e28d558a42",
+          "a": "04d401f4f90e181b",
+          "b": "6da3356d303485e9",
+          "distance": 15,
+          "oneWay": false,
+          "blocked": false,
+          "instructionsAB": "Gira a destra verso gli ascensori.",
+          "instructionsBA": "Esci dall’ascensore e vai a sinistra."
+        },
+        {
+          "id": "a15bb1abf5803ebd",
+          "a": "06fabf00cceec753",
+          "b": "f6510bf41de48fc9",
+          "distance": 20,
+          "oneWay": false,
+          "blocked": false,
+          "instructionsAB": "Supera la porta tagliafuoco e sali la rampa.",
+          "instructionsBA": "Scendi la rampa e supera la porta tagliafuoco."
+        },
+        {
+          "id": "26cee6192314a0c9",
+          "a": "6da3356d303485e9",
+          "b": "f6510bf41de48fc9",
+          "distance": 30,
+          "oneWay": false,
+          "blocked": false,
+          "instructionsAB": "Sali al piano 1 e segui il corridoio.",
+          "instructionsBA": "Raggiungi l’ascensore e scendi al piano terra."
+        },
+        {
+          "id": "4187932afee98db6",
+          "a": "04d401f4f90e181b",
+          "b": "8f2927baa31a1622",
+          "distance": 10,
+          "oneWay": false,
+          "blocked": false,
+          "instructionsAB": "Segui il profumo di caffè, porta a vetri.",
+          "instructionsBA": "Torna all’atrio dalla porta a vetri."
+        },
+        {
+          "id": "111f68f15ee55c9b",
+          "a": "8f2927baa31a1622",
+          "b": "6da3356d303485e9",
+          "distance": 14,
+          "oneWay": true,
+          "blocked": false,
+          "instructionsAB": "Uscita di servizio verso gli ascensori (senso unico).",
+          "instructionsBA": ""
+        }
+      ]
+    }
+  ]
+}
