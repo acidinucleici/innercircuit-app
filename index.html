@@ -2,15 +2,13 @@
 <html lang="it">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#161b22" />
-    <link rel="icon" href="icon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="icon-180.png" />
-    <title>InnerCircuit · percorsi QR</title>
-    <script type="module" crossorigin src="./assets/index-D-gpE6EF.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-amqd_1mx.css">
-  <link rel="manifest" href="./manifest.webmanifest"></head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>InnerCircuit · trova la strada</title>
+    <!-- La radice porta alla pagina pubblica; l'editor sta in editor/. -->
+    <script>location.replace('vai/' + location.search + location.hash);</script>
+    <noscript><meta http-equiv="refresh" content="0; url=vai/" /></noscript>
+  </head>
   <body>
-    <div id="root"></div>
+    <p><a href="vai/">Vai alla pagina per trovare la strada</a></p>
   </body>
 </html>
